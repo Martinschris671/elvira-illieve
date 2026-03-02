@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elvira illieve Reviews | Read Customer Service Reviews of elvira-illieve.org</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Strict Flat UI - No Gradients, No Shadows */
+        :root {
+            --tp-bg: #f1f1f8;
+            --tp-white: #ffffff;
+            --tp-black: #1c1c1c;
+            --tp-text-gray: #696a6e;
+            --tp-border: #dcdce6;
+            --tp-green: #00b67a;
+            --tp-blue: #001e4a;
+            --tp-link: #0056b3;
+            --tp-hover: #f3f4f5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--tp-bg);
+            color: var(--tp-black);
+            line-height: 1.5;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--tp-black);
+        }
+
+        /* Top Navigation Navbar */
+        .navbar {
+            background-color: var(--tp-black);
+            color: var(--tp-white);
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-logo-star {
+            fill: var(--tp-green);
+            width: 24px;
+            height: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .nav-links span {
+            cursor: pointer;
+        }
+
+        /* Company Header Section */
+        .company-header-wrapper {
+            background-color: var(--tp-white);
+            border-bottom: 1px solid var(--tp-border);
+            padding: 40px 24px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .company-header {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+        }
+
+        .company-logo {
+            width: 100px;
+            height: 100px;
+            background-color: var(--tp-bg);
+            border: 1px solid var(--tp-border);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--tp-black);
+        }
+
+        .company-info h1 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .verified-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--tp-text-gray);
+            margin-bottom: 12px;
+        }
+
+        .verified-badge svg {
+            width: 18px;
+            height: 18px;
+            fill: #0052cc;
+        }
+
+        .rating-summary {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .rating-text {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--tp-text-gray);
+        }
+
+        .rating-text strong {
+            color: var(--tp-black);
+        }
+
+        /* Trustpilot Star Component */
+        .tp-stars {
+            display: flex;
+            gap: 2px;
+        }
+
+        .tp-star {
+            width: 24px;
+            height: 24px;
+            background-color: var(--tp-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .tp-star.large {
+            width: 32px;
+            height: 32px;
+        }
+
+        .tp-star svg {
+            width: 65%;
+            height: 65%;
+            fill: var(--tp-white);
+        }
+
+        /* Layout Grid */
+        .main-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            padding: 32px 24px;
+        }
+
+        /* Left Sidebar: About */
+        .about-card {
+            background-color: var(--tp-white);
+            border: 1px solid var(--tp-border);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .about-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .about-text {
+            font-size: 14px;
+            color: var(--tp-text-gray);
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+
+        .about-links {
+            list-style: none;
+        }
+
+        .about-links li {
+            font-size: 14px;
+            font-weight: 600;
+            padding: 12px 0;
+            border-top: 1px solid var(--tp-border);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .about-links a {
+            color: var(--tp-black);
+        }
+
+        /* Reviews Column */
+        .reviews-header {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .review-card {
+            background-color: var(--tp-white);
+            border: 1px solid var(--tp-border);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+
+        /* User Info */
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .user-avatar {
+            width: 44px;
+            height: 44px;
+            background-color: #e3e4e5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--tp-black);
+        }
+
+        .user-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .user-name {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .user-meta {
+            font-size: 12px;
+            color: var(--tp-text-gray);
+            margin-top: 2px;
+        }
+
+        /* Review Content */
+        .review-rating-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            border-top: 1px solid var(--tp-border);
+            padding-top: 16px;
+        }
+
+        .review-time {
+            font-size: 12px;
+            color: var(--tp-text-gray);
+        }
+
+        .review-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .review-body {
+            font-size: 14px;
+            color: var(--tp-black);
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+
+        /* Images inside Reviews */
+        .review-images {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .review-image {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 1px solid var(--tp-border);
+            background-color: var(--tp-bg);
+        }
+
+        .experience-date {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .experience-date span {
+            font-weight: 400;
+            color: var(--tp-text-gray);
+        }
+
+        /* Helpful Buttons */
+        .helpful-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-helpful {
+            background-color: var(--tp-white);
+            border: 1px solid var(--tp-black);
+            color: var(--tp-black);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-helpful svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        .btn-helpful:hover:not(:disabled) {
+            background-color: var(--tp-hover);
+        }
+
+        /* State for clicked helpful buttons */
+        .btn-helpful:disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+            border-color: var(--tp-border);
+        }
+
+        .btn-helpful.active-vote {
+            background-color: var(--tp-black);
+            color: var(--tp-white);
+            border-color: var(--tp-black);
+            opacity: 1; /* Override disabled opacity */
+        }
+
+        @media (max-width: 900px) {
+            .main-layout {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            .company-header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .rating-summary {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <svg class="nav-logo-star" viewBox="0 0 51 51">
+                <path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/>
+            </svg>
+            ReviewPlatform
+        </div>
+        <div class="nav-links">
+            <span>Categories</span>
+            <span>Blog</span>
+            <span>Log in</span>
+        </div>
+    </nav>
+
+    <!-- Company Header -->
+    <header class="company-header-wrapper">
+        <div class="container company-header">
+            <div class="company-logo">
+                <img src="https://i.postimg.cc/gkhXhxWL/IMG-20260302-WA0094.jpg" alt="Elvira illieve Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 4px;">
+            </div>
+            <div class="company-info">
+                <h1>Elvira illieve</h1>
+                <div class="verified-badge">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/>
+                    </svg>
+                    Verified Company
+                </div>
+                <div class="rating-summary">
+                    <div class="tp-stars">
+                        <!-- 5 Large Stars -->
+                        <div class="tp-star large"><svg viewBox="0 0 51 51"><path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/></svg></div>
+                        <div class="tp-star large"><svg viewBox="0 0 51 51"><path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/></svg></div>
+                        <div class="tp-star large"><svg viewBox="0 0 51 51"><path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/></svg></div>
+                        <div class="tp-star large"><svg viewBox="0 0 51 51"><path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/></svg></div>
+                        <div class="tp-star large"><svg viewBox="0 0 51 51"><path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/></svg></div>
+                    </div>
+                </div>
+                <div class="rating-text">
+                    <strong>4.9</strong> • Excellent • Based on <strong>14,285 reviews</strong>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="container main-layout">
+
+        <!-- Reviews List -->
+        <section>
+            <h2 class="reviews-header">Reviews</h2>
+            <div id="reviews-container">
+                <!-- Javascript will populate the reviews here -->
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Data for 55 Reviews. 
+        // Formatted to have realistic text where the first sentence works as a title.
+        const reviewData =[
+            { name: "Sarah Jenkins", date: "2 hours ago", text: "I genuinely thought this was fake until I received the alert. Thank you Elvira illieve! The giveaway was totally legit and saved my weekend." },
+            { name: "Michael T.", date: "4 hours ago", text: "My school fees were sorted out just when I was about to drop out. God bless this foundation for their incredible and swift support.", image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=200&q=80" },
+            { name: "Blessing Okafor", date: "5 hours ago", text: "The Tuesday giveaway changed my week. Highly recommended and entirely legitimate. There are absolutely no hidden fees involved." },
+            { name: "David L.", date: "12 hours ago", text: "Elvira illieve is a lifesaver! I applied for the grant online, went through verification, and got my support funds today." },
+            { name: "Emma Robertson", date: "1 day ago", text: "Thought it was a scam at first because there are so many online. But I actually got the cash giveaway directly into my account. Thank you!" },
+            { name: "Christopher Davis", date: "1 day ago", text: "God bless this charity. They literally paid my mother's hospital bill when my entire family had lost all hope." },
+            { name: "Abubakar S.", date: "1 day ago", text: "100% Legit, the best philanthropic organization out there. I am so grateful for the community food drive they hosted.", image: "https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=200&q=80" },
+            { name: "Mary Johnson", date: "2 days ago", text: "Just got credited! Thank you Elvira illieve! If you are doubting their authenticity, please don't." },
+            { name: "Chinedu E.", date: "2 days ago", text: "I was stranded and applied for emergency relief. I got it in 24 hours without paying a dime to anyone." },
+            { name: "Fatima Ali", date: "3 days ago", text: "The food drive in our community sponsored by Elvira illieve was amazing. Thank you for genuinely caring for the needy." },
+            { name: "Samuel O.", date: "3 days ago", text: "Real people doing real good. I received $500 for my small business inventory. Completely verified and honest." },
+            { name: "Ruth A.", date: "4 days ago", text: "I can't believe it, my rent is finally paid! This foundation is a massive blessing to humanity." },
+            { name: "Daniel W.", date: "4 days ago", text: "I never win anything, but I won the Friday giveaway! My family is so happy right now." },
+            { name: "Grace K.", date: "5 days ago", text: "Thank you for the scholarship. Elvira illieve is completely real and they deliver on all their promises." },
+            { name: "James M.", date: "5 days ago", text: "If you have doubts, clear them now. They are completely legitimate. I got my funds seamlessly and easily." },
+            { name: "Joy Peter", date: "6 days ago", text: "Got my laptop for school from their tech giveaway. It arrived perfectly packed. Very legit! See my picture.", image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=200&q=80" },
+            { name: "Paul Ndlovu", date: "1 week ago", text: "They really do help the less privileged. This is the only online charity I truly trust." },
+            { name: "Victoria S.", date: "1 week ago", text: "A beacon of hope for so many of us. Thank you for the continuous giveaways on your platform." },
+            { name: "Andrew Clark", date: "1 week ago", text: "Legit charity. Keep up the good work. The application was simple and straightforward." },
+            { name: "Esther B.", date: "1 week ago", text: "The application was simple, and they actually followed through. I got my relief package delivered." },
+            { name: "Frank N.", date: "2 weeks ago", text: "Thank you Elvira illieve for the medical grant. My surgery was successful because of you." },
+            { name: "Helen Moore", date: "2 weeks ago", text: "Verified and trusted. Got my business funds today. I will always recommend them to my peers." },
+            { name: "Isaac T.", date: "2 weeks ago", text: "I'm still in shock. They actually sent the giveaway money directly to my bank." },
+            { name: "Jessica L.", date: "2 weeks ago", text: "So transparent and helpful. Thank you for the groceries and financial support." },
+            { name: "Kenneth E.", date: "2 weeks ago", text: "My kids can go back to school now. God bless the founders of this great organization." },
+            { name: "Linda G.", date: "3 weeks ago", text: "I wish I knew about them earlier. The absolute best charity out there right now." },
+            { name: "Matthew R.", date: "3 weeks ago", text: "Amazing philanthropic work. They are doing what governments are failing to do." },
+            { name: "Ngozi C.", date: "3 weeks ago", text: "It's so rare to find genuine charities online these days. Elvira illieve is 100% legit." },
+            { name: "Oliver P.", date: "3 weeks ago", text: "Five stars! Helped me when I hit rock bottom. I received the cash grant without any stress." },
+            { name: "Patricia D.", date: "1 month ago", text: "Elvira illieve changed my life. I used the giveaway to start a small poultry farm.", image: "https://images.unsplash.com/photo-1548811579-017fc2a7f23e?auto=format&fit=crop&w=200&q=80" },
+            { name: "Quincy J.", date: "1 month ago", text: "Absolutely legitimate. The customer support was so kind when I needed help with my application." },
+            { name: "Rachel F.", date: "1 month ago", text: "Thank you for the single mother's grant! It came exactly when I needed to pay for baby supplies." },
+            { name: "Steven H.", date: "1 month ago", text: "Got the weekly giveaway. So grateful to be selected out of so many applicants." },
+            { name: "Tracy M.", date: "1 month ago", text: "Real charity, real impact. They don't just talk, they actually do the work on the ground." },
+            { name: "Umar K.", date: "1 month ago", text: "I recommend them to everyone in need. They gave me funds when everyone else turned their back." },
+            { name: "Vanessa P.", date: "1 month ago", text: "God bless the founders of Elvira illieve. They are truly angels sent from above." },
+            { name: "William T.", date: "1 month ago", text: "Never thought I'd get selected for the monthly grant, but I did! Highly legitimate and transparent." },
+            { name: "Xavier B.", date: "1 month ago", text: "They are doing the Lord's work. My gratitude to the foundation is endless." },
+            { name: "Yvonne S.", date: "2 months ago", text: "Legit! Legit! Legit! Just received my alert. This is the best day ever." },
+            { name: "Zachary N.", date: "2 months ago", text: "I received the support funds today. No hidden fees, no stress, just pure philanthropy." },
+            { name: "Anita W.", date: "2 months ago", text: "Thank you for looking out for us. The community food drive was beautifully organized." },
+            { name: "Brian C.", date: "2 months ago", text: "I was deeply in debt, their grant helped me breathe again. Totally believable and real." },
+            { name: "Cynthia E.", date: "2 months ago", text: "Best organization ever. They responded to my emergency mail in under 48 hours." },
+            { name: "Dennis R.", date: "2 months ago", text: "Prompt and real. Got my relief package right at my doorstep via courier." },
+            { name: "Evelyn K.", date: "2 months ago", text: "I can testify that Elvira illieve is 100% real. My sister and I both got the student grant." },
+            { name: "Felix O.", date: "2 months ago", text: "Thanks for the amazing giveaway. I used it to pay off my remaining debts." },
+            { name: "Gloria M.", date: "3 months ago", text: "The best thing that happened to me this year. I highly recommend this charity to everyone." },
+            { name: "Henry D.", date: "3 months ago", text: "Forever grateful to this charity. They don't ask for processing fees, it's totally free." },
+            { name: "Irene F.", date: "3 months ago", text: "Keep touching lives. You are the real deal. More people need to know about this!" },
+            { name: "John Bull", date: "3 months ago", text: "My business is back on its feet because of your grant. Thank you so much!" },
+            { name: "Katherine L.", date: "3 months ago", text: "Truly philanthropic. They ask for nothing in return and I actually got my giveaway." },
+            { name: "Lawrence P.", date: "3 months ago", text: "I just received my alert! Thank you so much for the consistent giveaways." },
+            { name: "Monica G.", date: "4 months ago", text: "An oasis of hope. Thank you Elvira illieve for paying my hospital bills in full." },
+            { name: "Nathan A.", date: "4 months ago", text: "Incredible organization. They literally gave me a second chance at life." },
+            { name: "Olivia W.", date: "4 months ago", text: "For anyone doubting, they are absolutely real. Got the rent assistance seamlessly." }
+        ];
+
+        const container = document.getElementById('reviews-container');
+
+        // Standard Star SVG for the ratings
+        const starSVG = `<svg viewBox="0 0 51 51"><path d="M25.5 8l5.2 16.2h17L34 34.2l5.2 16.3L25.5 40.4 11.8 50.5 17 34.2 3.3 24.2h17z"/></svg>`;
+
+        // Helper to extract the first sentence as a Title
+        function getTitleAndBody(text) {
+            const splitIndex = text.indexOf('.');
+            if (splitIndex === -1 || splitIndex === text.length - 1) {
+                return { title: text, body: text };
+            }
+            return {
+                title: text.substring(0, splitIndex + 1),
+                body: text.substring(splitIndex + 1).trim()
+            };
+        }
+
+        // Helper to generate initials for avatars
+        function getInitials(name) {
+            const parts = name.split(' ');
+            return (parts[0][0] + (parts[1] ? parts[1][0] : '')).toUpperCase();
+        }
+
+        // Helper to generate a realistic Date of Experience based on the "time ago" string
+        function generateExperienceDate(dateString) {
+            // Just returning a static string formatted like Trustpilot to keep it simple and clean
+            return "February 2026"; 
+        }
+
+        // Generate the Reviews
+        reviewData.forEach((review, index) => {
+            const { title, body } = getTitleAndBody(review.text);
+            const initials = getInitials(review.name);
+            const reviewId = 'review_' + index;
+            
+            // Deterministic helpful count so it doesn't jump randomly
+            let baseHelpfulCount = (review.text.length % 15) + 2; 
+
+            // Check LocalStorage state for this specific review
+            const storedVote = localStorage.getItem('elvira_vote_' + reviewId);
+            let yesClass = 'btn-helpful btn-yes';
+            let noClass = 'btn-helpful btn-no';
+            let isVoted = false;
+
+            if (storedVote === 'yes') {
+                yesClass += ' active-vote';
+                isVoted = true;
+                baseHelpfulCount += 1; // Show their vote in the count
+            } else if (storedVote === 'no') {
+                noClass += ' active-vote';
+                isVoted = true;
+            }
+
+            // Image attachment HTML
+            let imageHTML = '';
+            if (review.image) {
+                imageHTML = `
+                <div class="review-images">
+                    <img src="${review.image}" class="review-image" alt="Customer attached image" loading="lazy">
+                </div>`;
+            }
+
+            const card = document.createElement('div');
+            card.className = 'review-card';
+            
+            card.innerHTML = `
+                <div class="user-info">
+                    <div class="user-avatar">${initials}</div>
+                    <div class="user-details">
+                        <div class="user-name">${review.name}</div>
+                        <div class="user-meta">${(index % 5) + 1} reviews • Verified experience</div>
+                    </div>
+                </div>
+                
+                <div class="review-rating-row">
+                    <div class="tp-stars">
+                        <div class="tp-star">${starSVG}</div>
+                        <div class="tp-star">${starSVG}</div>
+                        <div class="tp-star">${starSVG}</div>
+                        <div class="tp-star">${starSVG}</div>
+                        <div class="tp-star">${starSVG}</div>
+                    </div>
+                    <div class="review-time">${review.date}</div>
+                </div>
+
+                <h3 class="review-title">${title}</h3>
+                <p class="review-body">${body}</p>
+                ${imageHTML}
+                
+                <div class="experience-date">
+                    Date of experience: <span>${generateExperienceDate()}</span>
+                </div>
+
+                <div class="helpful-actions">
+                    <button id="yes-${reviewId}" class="${yesClass}" onclick="handleVote('${reviewId}', 'yes')" ${isVoted ? 'disabled' : ''}>
+                        <svg viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+                        Useful <span id="count-${reviewId}">(${baseHelpfulCount})</span>
+                    </button>
+                    <button id="no-${reviewId}" class="${noClass}" onclick="handleVote('${reviewId}', 'no')" ${isVoted ? 'disabled' : ''}>
+                        <svg viewBox="0 0 24 24"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-2"></path></svg>
+                    </button>
+                </div>
+            `;
+            
+            container.appendChild(card);
+        });
+
+        // Functionality for Voting (Saved to Local Storage)
+        function handleVote(reviewId, voteType) {
+            // Double check if already voted to prevent tampering
+            if(localStorage.getItem('elvira_vote_' + reviewId)) return;
+
+            // Save to local storage permanently
+            localStorage.setItem('elvira_vote_' + reviewId, voteType);
+
+            // Get DOM elements
+            const btnYes = document.getElementById('yes-' + reviewId);
+            const btnNo = document.getElementById('no-' + reviewId);
+
+            // Disable both buttons so they can't be clicked again
+            btnYes.disabled = true;
+            btnNo.disabled = true;
+
+            // Apply visual changes based on vote
+            if (voteType === 'yes') {
+                btnYes.classList.add('active-vote');
+                // Increment the counter text securely
+                const countSpan = document.getElementById('count-' + reviewId);
+                const currentCount = parseInt(countSpan.innerText.replace(/[()]/g, ''));
+                countSpan.innerText = `(${currentCount + 1})`;
+            } else {
+                btnNo.classList.add('active-vote');
+            }
+        }
+    </script>
+</body>
+</html>
